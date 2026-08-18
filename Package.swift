@@ -21,8 +21,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "VirtualStadiumUISDK",
-            url: "https://artifacts.vs.sportradar.com/virtualstadium/uisdk/iOS/frameworks-prod/VirtualStadiumUISDK_1.2.2097.xcframework.zip",
-            checksum: "949771685836818cff870246898332a458e2e2d2b076a5fea18cbc08163cffaa"
+            url: "https://artifacts.vs.sportradar.com/virtualstadium/uisdk/iOS/frameworks-prod/VirtualStadiumUISDK_1.2.2195.xcframework.zip",
+            checksum: "288c7ffc75ba336dd872657f4ff4963d942a22dd508269f3cd1758001c88b7c8"
         ),
         .target(
             name: "VirtualStadiumUISDKTarget",
