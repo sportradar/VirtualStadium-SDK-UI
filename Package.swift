@@ -7,7 +7,7 @@ import PackageDescription
 let package = Package(
     name: "VirtualStadiumUISDK",
     platforms: [
-        .iOS(.v14)
+        .iOS(.v15)
     ],
     products: [
         .library(
@@ -16,13 +16,13 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/sportradar/VirtualStadium-SDK-Core", .exact("1.3.2516")),
+        .package(url: "https://github.com/sportradar/VirtualStadium-SDK-Core", .exact("1.3.2531")),
     ],
     targets: [
         .binaryTarget(
             name: "VirtualStadiumUISDK",
-            url: "https://artifacts.vs.sportradar.com/virtualstadium/uisdk/iOS/frameworks-prod/VirtualStadiumUISDK_1.3.2230.xcframework.zip",
-            checksum: "c7752f38c3f03f34b544e7aa68d48168194a7382b5294ffa414fa09e93f2229f"
+            url: "https://artifacts.vs.sportradar.com/virtualstadium/uisdk/iOS/frameworks-prod/VirtualStadiumUISDK_1.3.2349.xcframework.zip",
+            checksum: ""
         ),
         .target(
             name: "VirtualStadiumUISDKTarget",
